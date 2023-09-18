@@ -22,8 +22,8 @@ Welcome to the writing-samples wiki!
 
 [vpanageas@gmail.com](mailto:vpanageas@gmail.com)
 
-<div align'"left">
+<div align="left">
         <a href="https://www.youtube.com/watch?v=Z-vZuBX0Cmk">
-                <img src="Https://img.youtube.com/vi/Z-vZuBX0Cmk/0.jpg" style="wodth:100%;">
+                <img src="https://img.youtube.com/vi/Z-vZuBX0Cmk/0.jpg" style="wodth:100%;">
         </a>
 </div>
