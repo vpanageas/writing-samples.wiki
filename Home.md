@@ -14,4 +14,4 @@ Here is my text.
 
 Welcome to the writing-samples wiki!
 
-[jordan.stanchec@jpdocu.com](mailto:jordan.stanchev@jpdocu.com)
+[vpanageas.@gmail.com](mailto:vpanageas@gmail.com)
