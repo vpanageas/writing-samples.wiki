@@ -14,6 +14,8 @@ Here is my text.
 
 ## Heading 2
 
+### This is a heading for a place to link to!
+
 ### Heading 3
 
 Welcome to the writing-samples wiki!
