@@ -14,4 +14,4 @@ Here is my text.
 
 Welcome to the writing-samples wiki!
 
-[vpanageas.@gmail.com](mailto:vpanageas@gmail.com)
+[vpanageas@gmail.com](mailto:vpanageas@gmail.com)
